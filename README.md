@@ -6,14 +6,14 @@
 
 <p>Annonces des labos · Papers de recherche · Discussions · Repos GitHub · Actualité en français</p>
 
-<p><sub>ÉDITION DU 27 NOVEMBRE 2026</sub></p>
+<p><sub>ÉDITION DU 29 NOVEMBRE 2026</sub></p>
 
 <table>
 <tr>
-<td align="center" width="140"><h3>8</h3><sub>articles</sub></td>
-<td align="center" width="140"><h3>8</h3><sub>papers</sub></td>
-<td align="center" width="140"><h3>5</h3><sub>discussions</sub></td>
-<td align="center" width="140"><h3>4</h3><sub>repos</sub></td>
+<td align="center" width="140"><h3>4</h3><sub>articles</sub></td>
+<td align="center" width="140"><h3>2</h3><sub>papers</sub></td>
+<td align="center" width="140"><h3>3</h3><sub>discussions</sub></td>
+<td align="center" width="140"><h3>2</h3><sub>repos</sub></td>
 </tr>
 </table>
 
@@ -31,22 +31,19 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://janlukas.blog/posts/ai-self-hosting">AI made self-hosting fun again</a></b><br><sub>907 points sur Hacker News</sub></td>
+<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a></b><br><sub>971 points sur Hacker News</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://huggingface.co/papers/2611.34051"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png" width="160" alt=""></a></td>
-<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2611.34051">Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability</a></b><br><sub>124 votes sur Hugging Face</sub></td>
+<td width="176" valign="top"><a href="https://huggingface.co/papers/2611.34290"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34290.png" width="160" alt=""></a></td>
+<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2611.34290">StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation</a></b><br><sub>29 votes sur Hugging Face</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://github.com/opensetlabs/openset-llm"><img src="https://opengraph.githubassets.com/1/opensetlabs/openset-llm" width="160" alt=""></a></td>
-<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/opensetlabs/openset-llm">opensetlabs/openset-llm</a></b><br><sub>2089 étoiles sur GitHub</sub></td>
+<td width="176" valign="top"><a href="https://github.com/DeadInternetStudios/100x-engineer-skill"><img src="https://opengraph.githubassets.com/1/DeadInternetStudios/100x-engineer-skill" width="160" alt=""></a></td>
+<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/DeadInternetStudios/100x-engineer-skill">DeadInternetStudios/100x-engineer-skill</a></b><br><sub>2126 étoiles sur GitHub</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><sub>ANNONCE</sub><br><b><a href="https://huggingface.co/blog/video-trainium3">Taking Trainium3 to the Track: Generating Videos with LTX-2.5</a></b><br><sub>Hugging Face</sub></td>
-</tr>
-<tr>
-<td width="176" valign="top"><a href="https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/"><img src="https://www.actuia.com/storage/uploads/generated/11633-vvxswfl2-1200.jpg" width="160" alt=""></a></td>
-<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/">L&#x27;IA moins chère peut-elle appauvrir tout le monde ?</a></b><br><sub>ActuIA</sub></td>
+<td width="176" valign="top"><a href="https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/"><img src="https://www.actuia.com/storage/uploads/generated/11643-4czxro3n-1200.jpg" width="160" alt=""></a></td>
+<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/">SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente</a></b><br><sub>ActuIA</sub></td>
 </tr>
 </table>
 
@@ -58,12 +55,9 @@ Les dernières publications des labos et des blogs spécialisés.
 
 | Article | Source | Date |
 |---|---|---|
-| [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) | Hugging Face | 27 nov. 2026 |
-| [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) | Hugging Face | 26 nov. 2026 |
-| [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) | Hugging Face | 26 nov. 2026 |
-| [sqlite3_rsync: Database Remote-Copy Tool For SQLite](https://simonwillison.net/2026/Nov/26/sqlite3-rsync/) | Simon Willison | 26 nov. 2026 |
-| [The New York Times warns photographers not to update Photoshop over AI features](https://simonwillison.net/2026/Nov/26/hn-50651685/) | Simon Willison | 26 nov. 2026 |
-| [datasette-charts 0.3a0](https://simonwillison.net/2026/Nov/25/datasette-charts/) | Simon Willison | 25 nov. 2026 |
+| [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) | Simon Willison | 28 nov. 2026 |
+| [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) | Simon Willison | 28 nov. 2026 |
+| [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) | Simon Willison | 27 nov. 2026 |
 
 <a name="en-francais"></a>
 
@@ -73,8 +67,7 @@ L'actualité de l'IA dans la presse spécialisée francophone.
 
 | Article | Source | Date |
 |---|---|---|
-| [L'IA moins chère peut-elle appauvrir tout le monde ?](https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/) | ActuIA | 26 nov. 2026 |
-| [OpenAI revendique une limite de vitesse pour le calcul qui fait tourner l'IA](https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/) | ActuIA | 26 nov. 2026 |
+| [SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente](https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/) | ActuIA | 28 nov. 2026 |
 
 <a name="papers"></a>
 
@@ -84,14 +77,8 @@ Les papers de recherche les plus votés par la communauté Hugging Face.
 
 | Paper | Votes | Lien |
 |---|---|---|
-| [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://huggingface.co/papers/2611.34051) | 124 votes | [arXiv](https://arxiv.org/abs/2611.34051) |
-| [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://huggingface.co/papers/2611.34232) | 98 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.34232) |
-| [Mixture-of-Loops Transformer](https://huggingface.co/papers/2611.34923) | 73 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.34923) |
-| [What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models](https://huggingface.co/papers/2611.31619) | 52 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.31619) |
-| [ProxyGenBench: Benchmarking Proxy-Guided Video Generation](https://huggingface.co/papers/2611.34457) | 36 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.34457) |
-| [Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts](https://huggingface.co/papers/2611.28732) | 34 votes | [arXiv](https://arxiv.org/abs/2611.28732) |
-| [DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding](https://huggingface.co/papers/2611.34420) | 28 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.34420) |
-| [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](https://huggingface.co/papers/2611.34813) | 27 votes | [arXiv](https://arxiv.org/abs/2611.34813) |
+| [StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation](https://huggingface.co/papers/2611.34290) | 29 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.34290) |
+| [Let Vision-Language Models Generate Images through Their Representations](https://huggingface.co/papers/2611.31237) | 27 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.31237) |
 
 <a name="discussions"></a>
 
@@ -101,11 +88,9 @@ Les sujets IA qui font réagir sur Hacker News.
 
 | Sujet | Points | Discussion |
 |---|---|---|
-| [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) | 907 points | [443 commentaires](https://news.ycombinator.com/item?id=50660180) |
-| [The New York Times warns photographers not to update Photoshop over AI features](https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features) | 676 points | [538 commentaires](https://news.ycombinator.com/item?id=50647673) |
-| [Much shorter version of GRH Lean verification from Anthropic](https://github.com/lsernau/grh-lean) | 558 points | [356 commentaires](https://news.ycombinator.com/item?id=50648050) |
-| [The group chat where your AI talks behind your back](https://construct22.com/) | 501 points | [218 commentaires](https://news.ycombinator.com/item?id=50663595) |
-| [OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster](https://twitter.com/thsottiaux/status/2125784147889393806) | 499 points | [271 commentaires](https://news.ycombinator.com/item?id=50651117) |
+| [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) | 971 points | [387 commentaires](https://news.ycombinator.com/item?id=50676390) |
+| [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) | 807 points | [339 commentaires](https://news.ycombinator.com/item?id=50664325) |
+| [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) | 540 points | [341 commentaires](https://news.ycombinator.com/item?id=50643158) |
 
 <a name="repos"></a>
 
@@ -115,13 +100,12 @@ Des repos IA récents qui gagnent vite des étoiles sur GitHub.
 
 | Repo | Étoiles | Description |
 |---|---|---|
-| [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | 2089 étoiles | Python · Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. |
-| [nexu-io/opengame](https://github.com/nexu-io/opengame) | 1939 étoiles | TypeScript · The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to... |
-| [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | 1915 étoiles | Assembly · Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch... |
-| [sous-labs/songe](https://github.com/sous-labs/songe) | 921 étoiles | Python · A training engine for your local model, using your idle compute |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 2126 étoiles | JavaScript · 100x is a skill by a former Cursor engineer that turns prompts into formally verified,... |
+| [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | 1116 étoiles | C++ · Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU... |
 
 ## Éditions précédentes
 
+- [27 novembre 2026](editions/2026-11-27.md)
 - [25 novembre 2026](editions/2026-11-25.md)
 - [23 novembre 2026](editions/2026-11-23.md)
 - [22 novembre 2026](editions/2026-11-22.md)
