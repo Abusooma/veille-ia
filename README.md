@@ -6,14 +6,14 @@
 
 <p>Annonces des labos · Papers de recherche · Discussions · Repos GitHub · Actualité en français</p>
 
-<p><sub>ÉDITION DU 2 DÉCEMBRE 2026</sub></p>
+<p><sub>ÉDITION DU 4 DÉCEMBRE 2026</sub></p>
 
 <table>
 <tr>
-<td align="center" width="140"><h3>13</h3><sub>articles</sub></td>
+<td align="center" width="140"><h3>11</h3><sub>articles</sub></td>
 <td align="center" width="140"><h3>8</h3><sub>papers</sub></td>
-<td align="center" width="140"><h3>7</h3><sub>discussions</sub></td>
-<td align="center" width="140"><h3>1</h3><sub>repos</sub></td>
+<td align="center" width="140"><h3>4</h3><sub>discussions</sub></td>
+<td align="center" width="140"><h3>2</h3><sub>repos</sub></td>
 </tr>
 </table>
 
@@ -31,23 +31,22 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/">People report Claude sabotages any ML-related projects/tasks</a></b><br><sub>1096 points sur Hacker News</sub></td>
+<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></b><br><sub>988 points sur Hacker News</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://huggingface.co/papers/2611.37452"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37452.png" width="160" alt=""></a></td>
-<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2611.37452">When Does Temporal Grounding Help Video Reasoning?</a></b><br><sub>69 votes sur Hugging Face</sub></td>
+<td width="176" valign="top"><a href="https://huggingface.co/papers/2612.01618"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01618.png" width="160" alt=""></a></td>
+<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2612.01618">WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation</a></b><br><sub>84 votes sur Hugging Face</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://github.com/clipy-recorder/clipy"><img src="https://opengraph.githubassets.com/1/clipy-recorder/clipy" width="160" alt=""></a></td>
-<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/clipy-recorder/clipy">clipy-recorder/clipy</a></b><br><sub>1828 étoiles sur GitHub</sub></td>
+<td width="176" valign="top"><a href="https://github.com/wrong-nebula/forma"><img src="https://opengraph.githubassets.com/1/wrong-nebula/forma" width="160" alt=""></a></td>
+<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/wrong-nebula/forma">wrong-nebula/forma</a></b><br><sub>5843 étoiles sur GitHub</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"><img src="https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo" width="160" alt=""></a></td>
-<td valign="top"><sub>ANNONCE</sub><br><b><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Accurate scientific data curation and citation verification with Google Antigravity</a></b><br><sub>Google DeepMind</sub></td>
+<td colspan="2" valign="top"><sub>ANNONCE</sub><br><b><a href="https://huggingface.co/blog/qwen4">Welcome Qwen 4: Cutting-edge intelligence on-device</a></b><br><sub>Hugging Face</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/"><img src="https://www.actuia.com/storage/uploads/generated/11651-gsriqvpn-1200.jpg" width="160" alt=""></a></td>
-<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/">Le frein voulu par Anthropic et OpenAI touche déjà leurs clients</a></b><br><sub>ActuIA</sub></td>
+<td width="176" valign="top"><a href="https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"><img src="https://www.actuia.com/storage/uploads/generated/11657-phwoffwp-1200.jpg" width="160" alt=""></a></td>
+<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/">Les industriels européens sont invités à financer la conception de leurs propres puces d&#x27;IA</a></b><br><sub>ActuIA</sub></td>
 </tr>
 </table>
 
@@ -59,17 +58,16 @@ Les dernières publications des labos et des blogs spécialisés.
 
 | Article | Source | Date |
 |---|---|---|
-| [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) | OpenAI | 1er déc. 2026 |
-| [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) | OpenAI | 30 nov. 2026 |
-| [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) | Google DeepMind | 1er déc. 2026 |
-| [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) | Google DeepMind | 1er déc. 2026 |
-| [Bringing climate risk into focus with GenFocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/) | Google Research | 30 nov. 2026 |
-| [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) | Hugging Face | 1er déc. 2026 |
-| [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) | Hugging Face | 1er déc. 2026 |
-| [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) | Hugging Face | 30 nov. 2026 |
-| [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) | Simon Willison | 1er déc. 2026 |
-| [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/) | Simon Willison | 1er déc. 2026 |
-| [datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/) | Simon Willison | 1er déc. 2026 |
+| [How we measure alignment](https://openai.com/index/how-we-measure-alignment) | OpenAI | 3 déc. 2026 |
+| [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) | OpenAI | 2 déc. 2026 |
+| [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) | OpenAI | 2 déc. 2026 |
+| [Introducing MedGemma 2: Our most capable open model for health AI developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) | Google Research | 3 déc. 2026 |
+| [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) | Hugging Face | 4 déc. 2026 |
+| [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) | Hugging Face | 3 déc. 2026 |
+| [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) | Hugging Face | 3 déc. 2026 |
+| [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) | Simon Willison | 3 déc. 2026 |
+| [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) | Simon Willison | 3 déc. 2026 |
+| [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) | Simon Willison | 2 déc. 2026 |
 
 <a name="en-francais"></a>
 
@@ -79,8 +77,7 @@ L'actualité de l'IA dans la presse spécialisée francophone.
 
 | Article | Source | Date |
 |---|---|---|
-| [Le frein voulu par Anthropic et OpenAI touche déjà leurs clients](https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/) | ActuIA | 1er déc. 2026 |
-| [SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients](https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/) | ActuIA | 1er déc. 2026 |
+| [Les industriels européens sont invités à financer la conception de leurs propres puces d'IA](https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/) | ActuIA | 3 déc. 2026 |
 
 <a name="papers"></a>
 
@@ -90,14 +87,14 @@ Les papers de recherche les plus votés par la communauté Hugging Face.
 
 | Paper | Votes | Lien |
 |---|---|---|
-| [When Does Temporal Grounding Help Video Reasoning?](https://huggingface.co/papers/2611.37452) | 69 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.37452) |
-| [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](https://huggingface.co/papers/2611.41909) | 53 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.41909) |
-| [GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion](https://huggingface.co/papers/2611.41506) | 34 votes | [arXiv](https://arxiv.org/abs/2611.41506) |
-| [Vision in the Era of Agents: Toward Recursive Self-Improvement](https://huggingface.co/papers/2611.41879) | 25 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.41879) |
-| [Progress-Aware On-Policy Distillation for Multimodal Agents](https://huggingface.co/papers/2611.40952) | 24 votes | [arXiv](https://arxiv.org/abs/2611.40952) |
-| [ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression](https://huggingface.co/papers/2611.41446) | 15 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.41446) |
-| [NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature](https://huggingface.co/papers/2611.38050) | 14 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.38050) |
-| [Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs](https://huggingface.co/papers/2611.35456) | 13 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.35456) |
+| [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618) | 84 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.01618) |
+| [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659) | 47 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.41659) |
+| [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086) | 46 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.05086) |
+| [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411) | 32 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.03411) |
+| [Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907) | 28 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.03907) |
+| [Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329) | 27 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.03329) |
+| [Native Autoregressive Few-step Video Diffusion Model](https://huggingface.co/papers/2612.04334) | 26 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.04334) |
+| [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://huggingface.co/papers/2612.05396) | 20 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.05396) |
 
 <a name="discussions"></a>
 
@@ -107,13 +104,10 @@ Les sujets IA qui font réagir sur Hacker News.
 
 | Sujet | Points | Discussion |
 |---|---|---|
-| [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) | 1096 points | [373 commentaires](https://news.ycombinator.com/item?id=50698797) |
-| [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) | 800 points | [435 commentaires](https://news.ycombinator.com/item?id=50707834) |
-| [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 646 points | [621 commentaires](https://news.ycombinator.com/item?id=50691466) |
-| [Google account banned due to Gemini usage?](https://twitter.com/complex_maths/status/2126864616538165581) | 596 points | [373 commentaires](https://news.ycombinator.com/item?id=50687973) |
-| [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) | 586 points | [236 commentaires](https://news.ycombinator.com/item?id=50705136) |
-| [Cryptanalytic result from Anthropic: paper title leaked](https://scottaaronson.blog/?p=10405) | 556 points | [771 commentaires](https://news.ycombinator.com/item?id=50701252) |
-| [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 529 points | [200 commentaires](https://news.ycombinator.com/item?id=50693649) |
+| [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) | 988 points | [228 commentaires](https://news.ycombinator.com/item?id=50736464) |
+| [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) | 861 points | [557 commentaires](https://news.ycombinator.com/item?id=50735572) |
+| [A fictional, and simplified, account of an AI-enabled attack](https://ai-killchain.airwars.org) | 539 points | [422 commentaires](https://news.ycombinator.com/item?id=50742477) |
+| [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) | 534 points | [187 commentaires](https://news.ycombinator.com/item?id=50699217) |
 
 <a name="repos"></a>
 
@@ -123,10 +117,12 @@ Des repos IA récents qui gagnent vite des étoiles sur GitHub.
 
 | Repo | Étoiles | Description |
 |---|---|---|
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | 1828 étoiles | Rust · The AI-native screen recorder. Record your screen and talk; the people you share it... |
+| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 5843 étoiles | Rust · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling... |
+| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 1313 étoiles | Python · Freehand is an agent harness that leaves the decisions to the model: a ~200-word... |
 
 ## Éditions précédentes
 
+- [2 décembre 2026](editions/2026-12-02.md)
 - [29 novembre 2026](editions/2026-11-29.md)
 - [27 novembre 2026](editions/2026-11-27.md)
 - [25 novembre 2026](editions/2026-11-25.md)
