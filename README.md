@@ -6,14 +6,14 @@
 
 <p>Annonces des labos · Papers de recherche · Discussions · Repos GitHub · Actualité en français</p>
 
-<p><sub>ÉDITION DU 4 DÉCEMBRE 2026</sub></p>
+<p><sub>ÉDITION DU 5 DÉCEMBRE 2026</sub></p>
 
 <table>
 <tr>
-<td align="center" width="140"><h3>11</h3><sub>articles</sub></td>
+<td align="center" width="140"><h3>7</h3><sub>articles</sub></td>
 <td align="center" width="140"><h3>8</h3><sub>papers</sub></td>
-<td align="center" width="140"><h3>4</h3><sub>discussions</sub></td>
-<td align="center" width="140"><h3>2</h3><sub>repos</sub></td>
+<td align="center" width="140"><h3>5</h3><sub>discussions</sub></td>
+<td align="center" width="140"><h3>1</h3><sub>repos</sub></td>
 </tr>
 </table>
 
@@ -31,22 +31,23 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></b><br><sub>988 points sur Hacker News</sub></td>
+<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></b><br><sub>948 points sur Hacker News</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://huggingface.co/papers/2612.01618"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01618.png" width="160" alt=""></a></td>
-<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2612.01618">WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation</a></b><br><sub>84 votes sur Hugging Face</sub></td>
+<td width="176" valign="top"><a href="https://huggingface.co/papers/2612.06322"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png" width="160" alt=""></a></td>
+<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2612.06322">Agentic Geometric Perception</a></b><br><sub>75 votes sur Hugging Face</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://github.com/wrong-nebula/forma"><img src="https://opengraph.githubassets.com/1/wrong-nebula/forma" width="160" alt=""></a></td>
-<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/wrong-nebula/forma">wrong-nebula/forma</a></b><br><sub>5843 étoiles sur GitHub</sub></td>
+<td width="176" valign="top"><a href="https://github.com/erkamyaman/safe-anything"><img src="https://opengraph.githubassets.com/1/erkamyaman/safe-anything" width="160" alt=""></a></td>
+<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/erkamyaman/safe-anything">erkamyaman/safe-anything</a></b><br><sub>1014 étoiles sur GitHub</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><sub>ANNONCE</sub><br><b><a href="https://huggingface.co/blog/qwen4">Welcome Qwen 4: Cutting-edge intelligence on-device</a></b><br><sub>Hugging Face</sub></td>
+<td width="176" valign="top"><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"><img src="https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png" width="160" alt=""></a></td>
+<td valign="top"><sub>ANNONCE</sub><br><b><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Commitment tuning: Training reasoning models without annotated rationales</a></b><br><sub>Google Research</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/"><img src="https://www.actuia.com/storage/uploads/generated/11657-phwoffwp-1200.jpg" width="160" alt=""></a></td>
-<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/">Les industriels européens sont invités à financer la conception de leurs propres puces d&#x27;IA</a></b><br><sub>ActuIA</sub></td>
+<td width="176" valign="top"><a href="https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/"><img src="https://www.actuia.com/storage/uploads/generated/11667-ifwcd5wn-1200.jpg" width="160" alt=""></a></td>
+<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/">INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin</a></b><br><sub>ActuIA</sub></td>
 </tr>
 </table>
 
@@ -58,16 +59,12 @@ Les dernières publications des labos et des blogs spécialisés.
 
 | Article | Source | Date |
 |---|---|---|
-| [How we measure alignment](https://openai.com/index/how-we-measure-alignment) | OpenAI | 3 déc. 2026 |
-| [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) | OpenAI | 2 déc. 2026 |
-| [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership) | OpenAI | 2 déc. 2026 |
-| [Introducing MedGemma 2: Our most capable open model for health AI developers](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) | Google Research | 3 déc. 2026 |
-| [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) | Hugging Face | 4 déc. 2026 |
-| [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) | Hugging Face | 3 déc. 2026 |
-| [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) | Hugging Face | 3 déc. 2026 |
-| [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) | Simon Willison | 3 déc. 2026 |
-| [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) | Simon Willison | 3 déc. 2026 |
-| [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) | Simon Willison | 2 déc. 2026 |
+| [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) | OpenAI | 4 déc. 2026 |
+| [Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) | Google Research | 4 déc. 2026 |
+| [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) | Hugging Face | 4 déc. 2026 |
+| [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/) | Simon Willison | 4 déc. 2026 |
+| [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/) | Simon Willison | 4 déc. 2026 |
+| [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/) | Simon Willison | 4 déc. 2026 |
 
 <a name="en-francais"></a>
 
@@ -77,7 +74,7 @@ L'actualité de l'IA dans la presse spécialisée francophone.
 
 | Article | Source | Date |
 |---|---|---|
-| [Les industriels européens sont invités à financer la conception de leurs propres puces d'IA](https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/) | ActuIA | 3 déc. 2026 |
+| [INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin](https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/) | ActuIA | 4 déc. 2026 |
 
 <a name="papers"></a>
 
@@ -87,14 +84,14 @@ Les papers de recherche les plus votés par la communauté Hugging Face.
 
 | Paper | Votes | Lien |
 |---|---|---|
-| [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618) | 84 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.01618) |
-| [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659) | 47 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.41659) |
-| [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086) | 46 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.05086) |
-| [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411) | 32 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.03411) |
-| [Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907) | 28 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.03907) |
-| [Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329) | 27 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.03329) |
-| [Native Autoregressive Few-step Video Diffusion Model](https://huggingface.co/papers/2612.04334) | 26 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.04334) |
-| [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://huggingface.co/papers/2612.05396) | 20 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.05396) |
+| [Agentic Geometric Perception](https://huggingface.co/papers/2612.06322) | 75 votes | [arXiv](https://arxiv.org/abs/2612.06322) |
+| [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524) | 48 votes | [arXiv](https://arxiv.org/abs/2612.05524) |
+| [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://huggingface.co/papers/2612.05163) | 39 votes | [arXiv](https://arxiv.org/abs/2612.05163) |
+| [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](https://huggingface.co/papers/2612.06137) | 36 votes | [arXiv](https://arxiv.org/abs/2612.06137) |
+| [Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing](https://huggingface.co/papers/2612.06310) | 30 votes | [arXiv](https://arxiv.org/abs/2612.06310) |
+| [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://huggingface.co/papers/2612.05986) | 23 votes | [arXiv](https://arxiv.org/abs/2612.05986) |
+| [CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://huggingface.co/papers/2611.40817) | 21 votes · code disponible | [arXiv](https://arxiv.org/abs/2611.40817) |
+| [SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding](https://huggingface.co/papers/2612.05210) | 19 votes | [arXiv](https://arxiv.org/abs/2612.05210) |
 
 <a name="discussions"></a>
 
@@ -104,10 +101,11 @@ Les sujets IA qui font réagir sur Hacker News.
 
 | Sujet | Points | Discussion |
 |---|---|---|
-| [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) | 988 points | [228 commentaires](https://news.ycombinator.com/item?id=50736464) |
-| [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) | 861 points | [557 commentaires](https://news.ycombinator.com/item?id=50735572) |
-| [A fictional, and simplified, account of an AI-enabled attack](https://ai-killchain.airwars.org) | 539 points | [422 commentaires](https://news.ycombinator.com/item?id=50742477) |
-| [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) | 534 points | [187 commentaires](https://news.ycombinator.com/item?id=50699217) |
+| [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | 948 points | [637 commentaires](https://news.ycombinator.com/item?id=50762585) |
+| [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) | 854 points | [472 commentaires](https://news.ycombinator.com/item?id=50754860) |
+| [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | 703 points | [352 commentaires](https://news.ycombinator.com/item?id=50768834) |
+| [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) | 626 points | [418 commentaires](https://news.ycombinator.com/item?id=50757517) |
+| [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) | 605 points | [341 commentaires](https://news.ycombinator.com/item?id=50760520) |
 
 <a name="repos"></a>
 
@@ -117,11 +115,11 @@ Des repos IA récents qui gagnent vite des étoiles sur GitHub.
 
 | Repo | Étoiles | Description |
 |---|---|---|
-| [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 5843 étoiles | Rust · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling... |
-| [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 1313 étoiles | Python · Freehand is an agent harness that leaves the decisions to the model: a ~200-word... |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 1014 étoiles | Rust · Find the holes before someone else does. A security reviewer for your code and your AI... |
 
 ## Éditions précédentes
 
+- [4 décembre 2026](editions/2026-12-04.md)
 - [2 décembre 2026](editions/2026-12-02.md)
 - [29 novembre 2026](editions/2026-11-29.md)
 - [27 novembre 2026](editions/2026-11-27.md)
