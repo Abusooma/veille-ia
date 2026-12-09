@@ -6,14 +6,14 @@
 
 <p>Annonces des labos · Papers de recherche · Discussions · Repos GitHub · Actualité en français</p>
 
-<p><sub>ÉDITION DU 7 DÉCEMBRE 2026</sub></p>
+<p><sub>ÉDITION DU 9 DÉCEMBRE 2026</sub></p>
 
 <table>
 <tr>
-<td align="center" width="140"><h3>5</h3><sub>articles</sub></td>
+<td align="center" width="140"><h3>14</h3><sub>articles</sub></td>
 <td align="center" width="140"><h3>8</h3><sub>papers</sub></td>
-<td align="center" width="140"><h3>3</h3><sub>discussions</sub></td>
-<td align="center" width="140"><h3>3</h3><sub>repos</sub></td>
+<td align="center" width="140"><h3>6</h3><sub>discussions</sub></td>
+<td align="center" width="140"><h3>2</h3><sub>repos</sub></td>
 </tr>
 </table>
 
@@ -23,7 +23,7 @@
 
 ---
 
-<p align="center"><a href="#essentiel">L'essentiel</a> · <a href="#a-lire">À lire</a> · <a href="#papers">Papers du moment</a> · <a href="#discussions">Discussions</a> · <a href="#repos">Repos à suivre</a></p>
+<p align="center"><a href="#essentiel">L'essentiel</a> · <a href="#a-lire">À lire</a> · <a href="#en-francais">En français</a> · <a href="#papers">Papers du moment</a> · <a href="#discussions">Discussions</a> · <a href="#repos">Repos à suivre</a></p>
 
 <a name="essentiel"></a>
 
@@ -31,18 +31,22 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></b><br><sub>1241 points sur Hacker News</sub></td>
+<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</a></b><br><sub>1047 points sur Hacker News</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://huggingface.co/papers/2612.04464"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04464.png" width="160" alt=""></a></td>
-<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2612.04464">ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments</a></b><br><sub>77 votes sur Hugging Face</sub></td>
+<td width="176" valign="top"><a href="https://huggingface.co/papers/2612.09310"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09310.png" width="160" alt=""></a></td>
+<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2612.09310">ECOS: Exploration-Calibrated On-Policy Self-Distillation</a></b><br><sub>77 votes sur Hugging Face</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://github.com/wrong-nebula/sculta"><img src="https://opengraph.githubassets.com/1/wrong-nebula/sculta" width="160" alt=""></a></td>
-<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta</a></b><br><sub>12458 étoiles sur GitHub</sub></td>
+<td width="176" valign="top"><a href="https://github.com/liebridunin1973/meshmuse"><img src="https://opengraph.githubassets.com/1/liebridunin1973/meshmuse" width="160" alt=""></a></td>
+<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/liebridunin1973/meshmuse">liebridunin1973/meshmuse</a></b><br><sub>1332 étoiles sur GitHub</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><sub>ANNONCE</sub><br><b><a href="https://huggingface.co/blog/harness-adapters-for-all">Harness Adapters for All, Now!</a></b><br><sub>Hugging Face</sub></td>
+<td colspan="2" valign="top"><sub>ANNONCE</sub><br><b><a href="https://openai.com/index/mazda-openai-automotive-design-astra">How Mazda and OpenAI are rethinking automotive design with Astra</a></b><br><sub>OpenAI</sub></td>
+</tr>
+<tr>
+<td width="176" valign="top"><a href="https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/"><img src="https://www.actuia.com/storage/uploads/generated/11684-6fzasjvl-1200.jpg" width="160" alt=""></a></td>
+<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/">Deezer défend l&#x27;étiquetage de la musique IA avec un sondage Ipsos et ses propres données</a></b><br><sub>ActuIA</sub></td>
 </tr>
 </table>
 
@@ -54,11 +58,29 @@ Les dernières publications des labos et des blogs spécialisés.
 
 | Article | Source | Date |
 |---|---|---|
-| [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) | OpenAI | 5 déc. 2026 |
-| [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) | Hugging Face | 7 déc. 2026 |
-| [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) | Simon Willison | 7 déc. 2026 |
-| [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) | Simon Willison | 6 déc. 2026 |
-| [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent/) | Simon Willison | 5 déc. 2026 |
+| [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) | OpenAI | 9 déc. 2026 |
+| [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) | OpenAI | 8 déc. 2026 |
+| [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) | OpenAI | 8 déc. 2026 |
+| [Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/) | Google DeepMind | 8 déc. 2026 |
+| [Global models, local rivers: our flood forecasting pilot with the WMO](https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/) | Google Research | 8 déc. 2026 |
+| [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) | Hugging Face | 9 déc. 2026 |
+| [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) | Hugging Face | 9 déc. 2026 |
+| [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) | Hugging Face | 9 déc. 2026 |
+| [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/) | Simon Willison | 9 déc. 2026 |
+| [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/) | Simon Willison | 9 déc. 2026 |
+| [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) | Simon Willison | 8 déc. 2026 |
+
+<a name="en-francais"></a>
+
+## En français
+
+L'actualité de l'IA dans la presse spécialisée francophone.
+
+| Article | Source | Date |
+|---|---|---|
+| [Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données](https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/) | ActuIA | 9 déc. 2026 |
+| [L'agent de Meta arrive sur les sites marchands français sans toujours se signaler](https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/) | ActuIA | 9 déc. 2026 |
+| [ChatGPTforce branche le CRM Salesforce sur la régie publicitaire d'OpenAI](https://www.actuia.com/actualite/chatgptforce-branche-le-crm-salesforce-sur-la-regie-publicitaire-dopenai/) | ActuIA | 9 déc. 2026 |
 
 <a name="papers"></a>
 
@@ -68,14 +90,14 @@ Les papers de recherche les plus votés par la communauté Hugging Face.
 
 | Paper | Votes | Lien |
 |---|---|---|
-| [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://huggingface.co/papers/2612.04464) | 77 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.04464) |
-| [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://huggingface.co/papers/2612.07395) | 44 votes | [arXiv](https://arxiv.org/abs/2612.07395) |
-| [CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890) | 36 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.07890) |
-| [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://huggingface.co/papers/2611.35062) | 29 votes | [arXiv](https://arxiv.org/abs/2611.35062) |
-| [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game](https://huggingface.co/papers/2612.07628) | 28 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.07628) |
-| [Inverse VFX: Recovering Executable Effect Trees from Text and Video](https://huggingface.co/papers/2612.03822) | 24 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.03822) |
-| [What Transfers to Action: Linking VLM Capabilities to VLA Performance](https://huggingface.co/papers/2612.05699) | 21 votes | [arXiv](https://arxiv.org/abs/2612.05699) |
-| [EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars](https://huggingface.co/papers/2612.05000) | 21 votes | [arXiv](https://arxiv.org/abs/2612.05000) |
+| [ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://huggingface.co/papers/2612.09310) | 77 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.09310) |
+| [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://huggingface.co/papers/2612.11567) | 69 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.11567) |
+| [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838) | 65 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.12838) |
+| [HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://huggingface.co/papers/2612.05657) | 63 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.05657) |
+| [Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517) | 50 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.12517) |
+| [MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion](https://huggingface.co/papers/2612.13005) | 40 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.13005) |
+| [EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880) | 31 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.11880) |
+| [LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](https://huggingface.co/papers/2612.07734) | 28 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.07734) |
 
 <a name="discussions"></a>
 
@@ -85,9 +107,12 @@ Les sujets IA qui font réagir sur Hacker News.
 
 | Sujet | Points | Discussion |
 |---|---|---|
-| [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | 1241 points | [830 commentaires](https://news.ycombinator.com/item?id=50775641) |
-| [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 1050 points | [342 commentaires](https://news.ycombinator.com/item?id=50783703) |
-| [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) | 543 points | [157 commentaires](https://news.ycombinator.com/item?id=50788769) |
+| [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) | 1047 points | [662 commentaires](https://news.ycombinator.com/item?id=50809071) |
+| [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) | 654 points | [598 commentaires](https://news.ycombinator.com/item?id=50822944) |
+| [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) | 585 points | [192 commentaires](https://news.ycombinator.com/item?id=50810899) |
+| [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) | 584 points | [330 commentaires](https://news.ycombinator.com/item?id=50812001) |
+| [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) | 498 points | [443 commentaires](https://news.ycombinator.com/item?id=50796504) |
+| [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | 479 points | [502 commentaires](https://news.ycombinator.com/item?id=50787397) |
 
 <a name="repos"></a>
 
@@ -97,12 +122,12 @@ Des repos IA récents qui gagnent vite des étoiles sur GitHub.
 
 | Repo | Étoiles | Description |
 |---|---|---|
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 12458 étoiles | Rust · A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling... |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 2055 étoiles | JavaScript · Game-Anything: Play Games. Learn Anything |
-| [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | 1584 étoiles | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent... |
+| [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | 1332 étoiles | AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds... |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | 1136 étoiles | Rust · Blender MCP, in Rust. 20x faster tool calls. |
 
 ## Éditions précédentes
 
+- [7 décembre 2026](editions/2026-12-07.md)
 - [5 décembre 2026](editions/2026-12-05.md)
 - [4 décembre 2026](editions/2026-12-04.md)
 - [2 décembre 2026](editions/2026-12-02.md)
