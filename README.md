@@ -6,14 +6,14 @@
 
 <p>Annonces des labos · Papers de recherche · Discussions · Repos GitHub · Actualité en français</p>
 
-<p><sub>ÉDITION DU 17 DÉCEMBRE 2026</sub></p>
+<p><sub>ÉDITION DU 19 DÉCEMBRE 2026</sub></p>
 
 <table>
 <tr>
-<td align="center" width="140"><h3>10</h3><sub>articles</sub></td>
+<td align="center" width="140"><h3>13</h3><sub>articles</sub></td>
 <td align="center" width="140"><h3>8</h3><sub>papers</sub></td>
-<td align="center" width="140"><h3>4</h3><sub>discussions</sub></td>
-<td align="center" width="140"><h3>1</h3><sub>repos</sub></td>
+<td align="center" width="140"><h3>5</h3><sub>discussions</sub></td>
+<td align="center" width="140"><h3>0</h3><sub>repos</sub></td>
 </tr>
 </table>
 
@@ -23,7 +23,7 @@
 
 ---
 
-<p align="center"><a href="#essentiel">L'essentiel</a> · <a href="#a-lire">À lire</a> · <a href="#en-francais">En français</a> · <a href="#papers">Papers du moment</a> · <a href="#discussions">Discussions</a> · <a href="#repos">Repos à suivre</a></p>
+<p align="center"><a href="#essentiel">L'essentiel</a> · <a href="#a-lire">À lire</a> · <a href="#en-francais">En français</a> · <a href="#papers">Papers du moment</a> · <a href="#discussions">Discussions</a></p>
 
 <a name="essentiel"></a>
 
@@ -31,23 +31,19 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://news.ycombinator.com/item?id=50927814">I don&#x27;t want your goddamn Claude output</a></b><br><sub>1600 points sur Hacker News</sub></td>
+<td colspan="2" valign="top"><sub>DISCUSSION</sub><br><b><a href="https://mistral.ai/news/mistral-5/">Mistral 5 Nano and Flash</a></b><br><sub>1655 points sur Hacker News</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://huggingface.co/papers/2612.11568"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11568.png" width="160" alt=""></a></td>
-<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2612.11568">What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</a></b><br><sub>87 votes sur Hugging Face</sub></td>
+<td width="176" valign="top"><a href="https://huggingface.co/papers/2612.23279"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23279.png" width="160" alt=""></a></td>
+<td valign="top"><sub>PAPER</sub><br><b><a href="https://huggingface.co/papers/2612.23279">AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</a></b><br><sub>342 votes sur Hugging Face</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://github.com/future-agi/omega"><img src="https://opengraph.githubassets.com/1/future-agi/omega" width="160" alt=""></a></td>
-<td valign="top"><sub>REPO</sub><br><b><a href="https://github.com/future-agi/omega">future-agi/omega</a></b><br><sub>1667 étoiles sur GitHub</sub></td>
+<td width="176" valign="top"><a href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"><img src="https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg" width="160" alt=""></a></td>
+<td valign="top"><sub>ANNONCE</sub><br><b><a href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/">Why Europe’s search data sharing mandate puts users’ privacy at risk</a></b><br><sub>Google Research</sub></td>
 </tr>
 <tr>
-<td width="176" valign="top"><a href="https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"><img src="https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif" width="160" alt=""></a></td>
-<td valign="top"><sub>ANNONCE</sub><br><b><a href="https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/">Building planetary resilience against disease outbreaks</a></b><br><sub>Google Research</sub></td>
-</tr>
-<tr>
-<td width="176" valign="top"><a href="https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/"><img src="https://www.actuia.com/storage/uploads/generated/11750-kx8whfmz-1200.jpg" width="160" alt=""></a></td>
-<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/">Voltalis simule sur la plateforme de NVIDIA des centres d&#x27;IA qui ralentissent quand le réseau sature</a></b><br><sub>ActuIA</sub></td>
+<td width="176" valign="top"><a href="https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/"><img src="https://www.actuia.com/storage/uploads/generated/11746-a5uhp1v7-1200.jpg" width="160" alt=""></a></td>
+<td valign="top"><sub>EN FRANÇAIS</sub><br><b><a href="https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/">Les agents d&#x27;IA coûtent plus que prévu à trois grandes entreprises sur quatre</a></b><br><sub>ActuIA</sub></td>
 </tr>
 </table>
 
@@ -59,13 +55,18 @@ Les dernières publications des labos et des blogs spécialisés.
 
 | Article | Source | Date |
 |---|---|---|
-| [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) | Google DeepMind | 16 déc. 2026 |
-| [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) | Google DeepMind | 16 déc. 2026 |
-| [Building planetary resilience against disease outbreaks](https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/) | Google Research | 16 déc. 2026 |
-| [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) | Hugging Face | 16 déc. 2026 |
-| [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) | Hugging Face | 16 déc. 2026 |
-| [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) | Simon Willison | 16 déc. 2026 |
-| [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) | Simon Willison | 16 déc. 2026 |
+| [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) | OpenAI | 18 déc. 2026 |
+| [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) | OpenAI | 18 déc. 2026 |
+| [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) | OpenAI | 18 déc. 2026 |
+| [Why Europe’s search data sharing mandate puts users’ privacy at risk](https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/) | Google Research | 18 déc. 2026 |
+| [Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini/) | Google Research | 18 déc. 2026 |
+| [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/) | Google Research | 18 déc. 2026 |
+| [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) | Hugging Face | 18 déc. 2026 |
+| [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) | Hugging Face | 18 déc. 2026 |
+| [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) | Hugging Face | 17 déc. 2026 |
+| [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) | Simon Willison | 18 déc. 2026 |
+| [datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/) | Simon Willison | 18 déc. 2026 |
+| [datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/) | Simon Willison | 18 déc. 2026 |
 
 <a name="en-francais"></a>
 
@@ -75,9 +76,7 @@ L'actualité de l'IA dans la presse spécialisée francophone.
 
 | Article | Source | Date |
 |---|---|---|
-| [Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature](https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/) | ActuIA | 17 déc. 2026 |
-| [Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code](https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/) | ActuIA | 16 déc. 2026 |
-| [LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire](https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/) | ActuIA | 16 déc. 2026 |
+| [Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre](https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/) | ActuIA | 18 déc. 2026 |
 
 <a name="papers"></a>
 
@@ -87,14 +86,14 @@ Les papers de recherche les plus votés par la communauté Hugging Face.
 
 | Paper | Votes | Lien |
 |---|---|---|
-| [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://huggingface.co/papers/2612.11568) | 87 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.11568) |
-| [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://huggingface.co/papers/2612.25958) | 52 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.25958) |
-| [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://huggingface.co/papers/2612.21936) | 43 votes | [arXiv](https://arxiv.org/abs/2612.21936) |
-| [Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation](https://huggingface.co/papers/2612.26075) | 37 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.26075) |
-| [Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](https://huggingface.co/papers/2612.21769) | 36 votes | [arXiv](https://arxiv.org/abs/2612.21769) |
-| [AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709) | 30 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.26709) |
-| [Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://huggingface.co/papers/2612.23913) | 29 votes | [arXiv](https://arxiv.org/abs/2612.23913) |
-| [BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](https://huggingface.co/papers/2611.09218) | 25 votes | [arXiv](https://arxiv.org/abs/2611.09218) |
+| [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://huggingface.co/papers/2612.23279) | 342 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.23279) |
+| [ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://huggingface.co/papers/2612.28817) | 75 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.28817) |
+| [ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://huggingface.co/papers/2612.29160) | 63 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.29160) |
+| [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://huggingface.co/papers/2612.29238) | 56 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.29238) |
+| [Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://huggingface.co/papers/2612.29132) | 48 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.29132) |
+| [AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://huggingface.co/papers/2612.29408) | 43 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.29408) |
+| [FEAL: The First Exam for Agentic Laboratories](https://huggingface.co/papers/2612.25628) | 41 votes | [arXiv](https://arxiv.org/abs/2612.25628) |
+| [Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://huggingface.co/papers/2612.29005) | 41 votes · code disponible | [arXiv](https://arxiv.org/abs/2612.29005) |
 
 <a name="discussions"></a>
 
@@ -104,23 +103,15 @@ Les sujets IA qui font réagir sur Hacker News.
 
 | Sujet | Points | Discussion |
 |---|---|---|
-| [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) | 1600 points | [721 commentaires](https://news.ycombinator.com/item?id=50927814) |
-| [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | 1194 points | [399 commentaires](https://news.ycombinator.com/item?id=50913048) |
-| [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | 711 points | [327 commentaires](https://news.ycombinator.com/item?id=50921547) |
-| [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | 608 points | [184 commentaires](https://news.ycombinator.com/item?id=50911482) |
-
-<a name="repos"></a>
-
-## Repos à suivre
-
-Des repos IA récents qui gagnent vite des étoiles sur GitHub.
-
-| Repo | Étoiles | Description |
-|---|---|---|
-| [future-agi/omega](https://github.com/future-agi/omega) | 1667 étoiles | TypeScript · Next-generation open-source framework for long-running, self-improving autonomous AI... |
+| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1655 points | [392 commentaires](https://news.ycombinator.com/item?id=50940325) |
+| [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | 711 points | [579 commentaires](https://news.ycombinator.com/item?id=50953587) |
+| [Anthropic's Rattle Language](https://github.com/anthropics/rattle) | 680 points | [391 commentaires](https://news.ycombinator.com/item?id=50953345) |
+| [Claude Conjectures](https://www.anthropic.com/conjectures) | 670 points | [404 commentaires](https://news.ycombinator.com/item?id=50938868) |
+| [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) | 629 points | [272 commentaires](https://news.ycombinator.com/item?id=50921804) |
 
 ## Éditions précédentes
 
+- [17 décembre 2026](editions/2026-12-17.md)
 - [16 décembre 2026](editions/2026-12-16.md)
 - [13 décembre 2026](editions/2026-12-13.md)
 - [11 décembre 2026](editions/2026-12-11.md)
